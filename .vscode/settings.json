@@ -1,0 +1,13 @@
+{
+    "C_Cpp.errorSquiggles": "disabled",
+    "files.associations": {
+        "*.l": "c",
+        "stdio.h": "c",
+        "string.h": "c",
+        "stdlib.h": "c",
+        "typeinfo": "c",
+        "ssc.tab.h": "c",
+        "symtab.h": "c"
+    },
+    "C_Cpp.dimInactiveRegions": false
+}

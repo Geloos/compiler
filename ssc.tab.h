@@ -1,100 +1,149 @@
-#ifndef SSC_TAB_H
-#define SSC_TAB_H
+/* A Bison parser, made by GNU Bison 3.8.2.  */
 
-#define TYPEDEF       256
-#define CHAR          257
-#define INT           258
-#define FLOAT         259
-#define STRING        260
-#define CLASS         261
-#define PRIVATE       262
-#define PROTECTED     263
-#define PUBLIC        264
-#define VOID          265
-#define STATIC        266
-#define UNION         267
-#define ENUM          268
-#define LIST          269
-#define CONTINUE      270
-#define BREAK         271
-#define IF            272
-#define ELSE          273
-#define WHILE         274
-#define FOR           275
-#define SWITCH        276
-#define CASE          277
-#define DEFAULT       278
-#define RETURN        279
-#define LENGTH        280
-#define NEW           281
-#define CIN           282
-#define COUT          283
-#define MAIN          284
-#define THIS          285
+/* Bison interface for Yacc-like parsers in C
 
-#define OROP          286
-#define ANDOP         287
-#define INCDEC        288
-#define EQUOP         289
-#define RELOP         290
-#define METH          291
-#define INP           292
-#define OUT           293
-#define SIZEOF        294
-#define ADDOP         295
-#define MULOP         296
-#define NOTOP         297
-#define REFER         298
-#define ASSIGN        299
-#define SEMI          300
-#define COLON         301
-#define COMMA         302
-#define LPAREN        303
-#define RPAREN        304
-#define LBRACK        305
-#define RBRACK        306
-#define LBRACE        307
-#define RBRACE        308
-#define DOT           309
+   Copyright (C) 1984, 1989-1990, 2000-2015, 2018-2021 Free Software Foundation,
+   Inc.
 
-#define LISTFUNC      310
-#define ID            311
-#define ICONST        312
-#define FCONST        313
-#define SCONST        314
-#define CCONST        315
+   This program is free software: you can redistribute it and/or modify
+   it under the terms of the GNU General Public License as published by
+   the Free Software Foundation, either version 3 of the License, or
+   (at your option) any later version.
 
-typedef union 
+   This program is distributed in the hope that it will be useful,
+   but WITHOUT ANY WARRANTY; without even the implied warranty of
+   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+   GNU General Public License for more details.
+
+   You should have received a copy of the GNU General Public License
+   along with this program.  If not, see <https://www.gnu.org/licenses/>.  */
+
+/* As a special exception, you may create a larger work that contains
+   part or all of the Bison parser skeleton and distribute that work
+   under terms of your choice, so long as that work isn't itself a
+   parser generator using the skeleton or a modified version thereof
+   as a parser skeleton.  Alternatively, if you modify or redistribute
+   the parser skeleton itself, you may (at your option) remove this
+   special exception, which will cause the skeleton and the resulting
+   Bison output files to be licensed under the GNU General Public
+   License without this special exception.
+
+   This special exception was added by the Free Software Foundation in
+   version 2.2 of Bison.  */
+
+/* DO NOT RELY ON FEATURES THAT ARE NOT DOCUMENTED in the manual,
+   especially those whose name start with YY_ or yy_.  They are
+   private implementation details that can be changed or removed.  */
+
+#ifndef YY_YY_SSC_TAB_H_INCLUDED
+# define YY_YY_SSC_TAB_H_INCLUDED
+/* Debug traces.  */
+#ifndef YYDEBUG
+# define YYDEBUG 0
+#endif
+#if YYDEBUG
+extern int yydebug;
+#endif
+
+/* Token kinds.  */
+#ifndef YYTOKENTYPE
+# define YYTOKENTYPE
+  enum yytokentype
+  {
+    YYEMPTY = -2,
+    YYEOF = 0,                     /* "end of file"  */
+    YYerror = 256,                 /* error  */
+    YYUNDEF = 257,                 /* "invalid token"  */
+    ID = 258,                      /* ID  */
+    ICONST = 259,                  /* ICONST  */
+    FCONST = 260,                  /* FCONST  */
+    SCONST = 261,                  /* SCONST  */
+    CCONST = 262,                  /* CCONST  */
+    LISTFUNC = 263,                /* LISTFUNC  */
+    TYPEDEF = 264,                 /* TYPEDEF  */
+    CHAR = 265,                    /* CHAR  */
+    INT = 266,                     /* INT  */
+    FLOAT = 267,                   /* FLOAT  */
+    STRING = 268,                  /* STRING  */
+    CLASS = 269,                   /* CLASS  */
+    PRIVATE = 270,                 /* PRIVATE  */
+    PROTECTED = 271,               /* PROTECTED  */
+    PUBLIC = 272,                  /* PUBLIC  */
+    VOID = 273,                    /* VOID  */
+    STATIC = 274,                  /* STATIC  */
+    UNION = 275,                   /* UNION  */
+    ENUM = 276,                    /* ENUM  */
+    LIST = 277,                    /* LIST  */
+    CONTINUE = 278,                /* CONTINUE  */
+    BREAK = 279,                   /* BREAK  */
+    IF = 280,                      /* IF  */
+    ELSE = 281,                    /* ELSE  */
+    WHILE = 282,                   /* WHILE  */
+    FOR = 283,                     /* FOR  */
+    SWITCH = 284,                  /* SWITCH  */
+    CASE = 285,                    /* CASE  */
+    DEFAULT = 286,                 /* DEFAULT  */
+    RETURN = 287,                  /* RETURN  */
+    LENGTH = 288,                  /* LENGTH  */
+    NEW = 289,                     /* NEW  */
+    CIN = 290,                     /* CIN  */
+    COUT = 291,                    /* COUT  */
+    MAIN = 292,                    /* MAIN  */
+    THIS = 293,                    /* THIS  */
+    OROP = 294,                    /* OROP  */
+    ANDOP = 295,                   /* ANDOP  */
+    INCDEC = 296,                  /* INCDEC  */
+    EQUOP = 297,                   /* EQUOP  */
+    RELOP = 298,                   /* RELOP  */
+    METH = 299,                    /* METH  */
+    INP = 300,                     /* INP  */
+    OUT = 301,                     /* OUT  */
+    SIZEOF = 302,                  /* SIZEOF  */
+    ADDOP = 303,                   /* ADDOP  */
+    MULOP = 304,                   /* MULOP  */
+    NOTOP = 305,                   /* NOTOP  */
+    REFER = 306,                   /* REFER  */
+    ASSIGN = 307,                  /* ASSIGN  */
+    SEMI = 308,                    /* SEMI  */
+    COLON = 309,                   /* COLON  */
+    COMMA = 310,                   /* COMMA  */
+    LPAREN = 311,                  /* LPAREN  */
+    RPAREN = 312,                  /* RPAREN  */
+    LBRACK = 313,                  /* LBRACK  */
+    RBRACK = 314,                  /* RBRACK  */
+    LBRACE = 315,                  /* LBRACE  */
+    RBRACE = 316,                  /* RBRACE  */
+    DOT = 317,                     /* DOT  */
+    PREINCDEC = 318,               /* PREINCDEC  */
+    POSTINCDEC = 319,              /* POSTINCDEC  */
+    IFREDUCE = 320                 /* IFREDUCE  */
+  };
+  typedef enum yytokentype yytoken_kind_t;
+#endif
+
+/* Value type.  */
+#if ! defined YYSTYPE && ! defined YYSTYPE_IS_DECLARED
+union YYSTYPE
 {
-    
-    int int_literal;
-    double double_literal;
-    char* str;
-    
-} YYSTYPE;
+#line 28 "ssc.y"
 
-typedef struct Symbol_data
-{
+  int    int_literal;
+  double double_literal;
+  char*  str;
 
-    char name[50];
+#line 135 "ssc.tab.h"
 
-} Symbol_data;
+};
+typedef union YYSTYPE YYSTYPE;
+# define YYSTYPE_IS_TRIVIAL 1
+# define YYSTYPE_IS_DECLARED 1
+#endif
 
-typedef struct 
-{
-    
-    Symbol_data *symbol;
-    int size;
-    int pos;
 
-} Symbol_table;
+extern YYSTYPE yylval;
 
-void yyerror(char x) {
-    
-    extern int yylineno;
-    extern char curr_line[200];
-    printf("Invalid Character:%c (line %d):%s\n", x, yylineno, curr_line);
-    
-}
 
-#endif 
+int yyparse (void);
+
+
+#endif /* !YY_YY_SSC_TAB_H_INCLUDED  */

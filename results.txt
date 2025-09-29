@@ -1,0 +1,576 @@
+3
+line:1 Token:264 value:typedef
+line:1 Token:265 value:char
+13
+11
+line:1 Token:258 value:ar
+19
+21
+line:1 Token:313 value:[
+line:1 Token:259 value:100
+line:1 Token:314 value:]
+22
+20
+line:1 Token:308 value:;
+10
+4
+2
+line:2 Token:276 value:enum
+line:2 Token:258 value:days
+line:2 Token:315 value:{
+line:2 Token:258 value:monday
+line:2 Token:307 value:=
+line:2 Token:259 value:1
+65
+49
+line:2 Token:310 value:,
+30
+28
+27
+line:2 Token:258 value:tuesday
+line:2 Token:310 value:,
+29
+26
+line:2 Token:258 value:wednesday
+line:2 Token:310 value:,
+29
+26
+line:2 Token:258 value:thursday
+line:2 Token:310 value:,
+29
+26
+line:2 Token:258 value:friday
+line:2 Token:316 value:}
+29
+26
+25
+line:2 Token:308 value:;
+24
+5
+2
+line:3 Token:269 value:class
+line:3 Token:258 value:t
+line:3 Token:315 value:{
+72
+line:4 Token:270 value:private
+line:4 Token:309 value::
+75
+line:5 Token:267 value:float
+15
+11
+line:5 Token:258 value:a
+19
+line:5 Token:310 value:,
+21
+85
+85
+line:5 Token:258 value:b
+19
+21
+line:5 Token:308 value:;
+85
+84
+83
+81
+79
+74
+line:6 Token:266 value:int
+78
+14
+11
+line:6 Token:277 value:list
+18
+line:6 Token:258 value:al
+line:6 Token:308 value:;
+21
+85
+85
+83
+81
+79
+73
+line:7 Token:258 value:days
+78
+12
+line:7 Token:258 value:d
+19
+line:7 Token:308 value:;
+21
+85
+85
+83
+81
+79
+73
+line:8 Token:272 value:public
+line:8 Token:309 value::
+77
+line:9 Token:267 value:float
+15
+11
+line:9 Token:258 value:zz
+19
+line:9 Token:311 value:(
+97
+line:9 Token:266 value:int
+14
+11
+line:9 Token:306 value:&
+100
+99
+line:9 Token:310 value:,
+line:9 Token:258 value:ar
+12
+line:9 Token:312 value:)
+19
+21
+101
+98
+96
+line:9 Token:308 value:;
+95
+93
+92
+80
+73
+line:10 Token:275 value:union
+78
+line:10 Token:315 value:{
+line:11 Token:266 value:int
+14
+11
+line:11 Token:258 value:i
+19
+21
+line:11 Token:313 value:[
+line:11 Token:259 value:2
+line:11 Token:314 value:]
+22
+20
+line:11 Token:308 value:;
+85
+85
+83
+91
+90
+line:12 Token:267 value:float
+15
+11
+line:12 Token:258 value:f
+19
+21
+line:12 Token:313 value:[
+line:12 Token:259 value:2
+line:12 Token:314 value:]
+22
+20
+line:12 Token:308 value:;
+85
+85
+83
+91
+89
+line:13 Token:316 value:}
+current depth:2 Symbol index:0 Name:i
+current depth:2 Symbol index:1 Name:f
+88
+line:13 Token:308 value:;
+87
+82
+79
+73
+line:14 Token:316 value:}
+current depth:1 Symbol index:0 Name:a
+current depth:1 Symbol index:1 Name:b
+current depth:1 Symbol index:2 Name:al
+current depth:1 Symbol index:3 Name:d
+70
+line:14 Token:308 value:;
+69
+6
+2
+line:15 Token:266 value:int
+line:15 Token:258 value:g
+14
+11
+19
+line:15 Token:313 value:[
+21
+line:15 Token:259 value:3
+line:15 Token:314 value:]
+22
+20
+line:15 Token:308 value:;
+85
+29
+107
+106
+104
+8
+2
+line:16 Token:266 value:int
+line:16 Token:258 value:g
+14
+11
+19
+line:16 Token:313 value:[
+21
+line:16 Token:259 value:3
+line:16 Token:314 value:]
+22
+20
+line:16 Token:313 value:[
+line:16 Token:259 value:2
+line:16 Token:314 value:]
+22
+20
+line:16 Token:308 value:;
+symbol being reffered:g 
+duplicate variable declaration of g in scope 0
+85
+29
+107
+106
+104
+8
+2
+line:17 Token:267 value:float
+15
+11
+line:17 Token:258 value:x
+19
+line:17 Token:307 value:=
+21
+85
+line:17 Token:260 value:5e-24
+66
+49
+line:17 Token:308 value:;
+30
+28
+107
+106
+104
+8
+2
+line:18 Token:266 value:int
+line:18 Token:258 value:g
+14
+11
+19
+line:18 Token:313 value:[
+21
+line:18 Token:259 value:3
+line:18 Token:314 value:]
+22
+20
+line:18 Token:313 value:[
+line:18 Token:259 value:2
+line:18 Token:314 value:]
+22
+20
+line:18 Token:307 value:=
+symbol being reffered:g 
+duplicate variable declaration of g in scope 0
+85
+line:18 Token:315 value:{
+line:18 Token:315 value:{
+line:18 Token:259 value:0X1A00
+65
+49
+line:18 Token:310 value:,
+30
+33
+line:18 Token:259 value:0X30F0
+65
+49
+line:18 Token:316 value:}
+30
+32
+31
+33
+line:18 Token:310 value:,
+line:18 Token:259 value:0X18D0
+65
+49
+line:18 Token:310 value:,
+30
+32
+line:18 Token:259 value:0XA030
+65
+49
+line:18 Token:316 value:}
+30
+32
+31
+28
+107
+106
+line:18 Token:308 value:;
+104
+8
+2
+line:19 Token:275 value:union
+line:19 Token:258 value:u
+line:19 Token:315 value:{
+line:20 Token:266 value:int
+14
+11
+line:20 Token:258 value:a
+19
+21
+line:20 Token:308 value:;
+85
+85
+83
+91
+90
+line:21 Token:265 value:char
+13
+11
+line:21 Token:258 value:b
+19
+21
+line:21 Token:313 value:[
+line:21 Token:259 value:4
+line:21 Token:314 value:]
+22
+20
+line:21 Token:308 value:;
+85
+85
+83
+91
+89
+line:22 Token:258 value:days
+12
+line:22 Token:258 value:dd
+19
+21
+line:22 Token:308 value:;
+85
+85
+83
+91
+89
+line:23 Token:316 value:}
+current depth:1 Symbol index:0 Name:a
+current depth:1 Symbol index:1 Name:b
+current depth:1 Symbol index:2 Name:dd
+88
+line:23 Token:308 value:;
+103
+7
+2
+line:24 Token:266 value:int
+line:24 Token:258 value:e
+14
+11
+19
+line:24 Token:307 value:=
+21
+85
+line:24 Token:259 value:3
+65
+49
+line:24 Token:308 value:;
+30
+28
+107
+106
+104
+8
+2
+line:25 Token:258 value:days
+12
+line:25 Token:277 value:list
+18
+line:25 Token:258 value:dl
+line:25 Token:313 value:[
+21
+line:25 Token:259 value:10
+line:25 Token:314 value:]
+22
+20
+line:25 Token:308 value:;
+85
+29
+107
+106
+104
+8
+2
+line:26 Token:268 value:string
+16
+11
+line:26 Token:258 value:str
+19
+line:26 Token:307 value:=
+21
+85
+line:26 Token:261 value:"string!"
+67
+49
+line:26 Token:308 value:;
+30
+28
+107
+106
+104
+8
+2
+line:27 Token:273 value:void
+17
+11
+line:27 Token:258 value:mystery_class
+19
+line:27 Token:299 value:::
+116
+line:27 Token:258 value:__try_it
+115
+line:27 Token:311 value:(
+line:27 Token:312 value:)
+121
+line:27 Token:315 value:{
+line:31 Token:258 value:ar
+129
+line:31 Token:258 value:z
+12
+19
+21
+line:31 Token:308 value:;
+85
+85
+127
+line:32 Token:274 value:static
+128
+line:32 Token:258 value:t
+line:32 Token:258 value:x
+12
+19
+21
+line:32 Token:308 value:;
+85
+85
+126
+line:33 Token:265 value:char
+129
+13
+11
+line:33 Token:258 value:str
+19
+21
+line:33 Token:313 value:[
+line:33 Token:259 value:100
+line:33 Token:314 value:]
+22
+20
+line:33 Token:308 value:;
+85
+85
+126
+line:34 Token:258 value:str
+129
+line:34 Token:307 value:=
+56
+symbol being reffered:str 
+line:35 Token:261 value:"another \n\
+\tstring!"
+67
+49
+line:35 Token:308 value:;
+61
+60
+59
+143
+132
+131
+line:36 Token:280 value:if
+line:36 Token:311 value:(
+line:36 Token:258 value:n
+129
+56
+line:36 Token:298 value:<=
+45
+line:36 Token:259 value:0
+65
+49
+line:36 Token:312 value:)
+37
+61
+59
+line:36 Token:258 value:x
+129
+56
+symbol being reffered:x 
+line:36 Token:317 value:.
+line:36 Token:258 value:a
+45
+61
+59
+line:36 line_context:   if (n <= 0) x.a = 0b1.0;
+line:37 Token:281 value:else
+line:37 Token:315 value:{
+line:38 Token:258 value:x
+line:38 Token:317 value:.
+line:38 Token:258 value:zz
+line:38 Token:311 value:(
+line:38 Token:258 value:n
+line:38 Token:303 value:-
+line:38 Token:259 value:1
+line:38 Token:310 value:,
+line:38 Token:258 value:z
+line:38 Token:312 value:)
+line:38 Token:308 value:;
+line:38 line_context:      x.zz(n-1,z); // call zz of x
+line:39 Token:258 value:x
+146
+144
+133
+130
+129
+56
+symbol being reffered:x 
+line:39 Token:317 value:.
+line:39 Token:258 value:b
+45
+61
+59
+line:39 line_context:      x.b = -x.a*car(x.al)/.314159E1;
+line:40 Token:316 value:}
+line:41 Token:258 value:x
+line:41 Token:317 value:.
+line:41 Token:258 value:i
+line:41 Token:313 value:[
+line:41 Token:259 value:0
+line:41 Token:314 value:]
+line:41 Token:307 value:=
+line:41 Token:258 value:u
+line:41 Token:317 value:.
+line:41 Token:258 value:a
+line:41 Token:307 value:=
+line:41 Token:259 value:0x33202036
+line:41 Token:308 value:;
+line:41 line_context:   x.i[0] = u.a = 0x33202036;
+130
+line:42 Token:258 value:x
+129
+56
+symbol being reffered:x 
+line:42 Token:317 value:.
+line:42 Token:258 value:i
+45
+61
+59
+line:42 line_context:   x.i[1] = 0o2762.3;
+line:43 Token:316 value:}
+line:44 Token:266 value:int
+line:44 Token:292 value:main
+line:44 Token:311 value:(
+line:44 Token:312 value:)
+line:44 Token:315 value:{
+line:45 Token:266 value:int
+line:45 Token:258 value:z
+line:45 Token:310 value:,
+line:45 Token:258 value:j
+line:45 Token:308 value:;

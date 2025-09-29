@@ -1,0 +1,76 @@
+%left   COMMA
+%right  ASSIGN
+%left   OROP
+%left   ANDOP
+%nonassoc NOTOP
+%left   EQUOP
+%left   RELOP
+%left   ADDOP
+%left   MULOP
+%nonassoc SIZEOF PREINCDEC
+%left   DOT LBRACK RBRACK LPAREN RPAREN POSTINCDEC
+
+%precedence IFREDUCE
+%precedence ELSE
+
+
+conflicts:
+
+SIZEOF expression • OROP expression
+SIZEOF expression • ANDOP expression
+ομοίως με  EQUOP, RELOP, ADDOP, MULOP
+
+Example:sizeof a + b 
+
+o analyths den kserei na tha kanei reduce to sizeof a kai meta to + b
+h tha kanei shift kai tha parei olo to sizeof (a + b)
+
+Lysh:
+
+Bazontas to sizeof se megalyterh proteraiothta apo EQUOP, RELOP, ADDOP, MULOP
+Ginetai (sizeof a) + b
+
+conflict:
+
+expression OROP expression • (…)
+
+expression ANDOP expression • (…)
+
+paradeigma: a - b - c -> (a - b) - c 
+giati aristerh proseristikothta
+
+a - b * c -> a - (b * c)
+giati MULOP proteraiothta
+
+confilct: a = b = c -> a = (b = c)
+giati deksia proseristikothta
+
+
+conflict:
+if_statement
+  : IF LPAREN general_expression RPAREN statement if_tail 
+  ;
+
+  if_tail
+  : ELSE statement                                
+  | %empty          %prec IFREDUCE               
+  ;
+
+    o kanonas if_statment kalei panta ena if_tail 
+    to if_tail mporei na ginei ELSE statment kai 
+    na exoyme if ... else ...
+    Allios empty kai to if menei mono toy 
+    
+    Se periptosh pou yparxei ELSE O parser dn 
+    kserei ama tha to balei sto pio kontino if h
+    to pio kontino if na meinh orfano 
+    Epeidh ftiaksame ena kanona proteraiothtas
+    kai to balame sto empty kai balame to ELSE 
+    pio pano se protaireothta apo to IFREDUCE
+    poy einai o kanonas toy empty.Ara ama 
+    yparxei ELSE tha to enosoume sto pio kontino
+    if giati exei megalyterh proteraiothta apo to 
+    empty.
+
+
+

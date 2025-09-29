@@ -1,0 +1,565 @@
+ssc.y: warning: 56 shift/reduce conflicts [-Wconflicts-sr]
+ssc.y: warning: shift/reduce conflict on token OROP [-Wcounterexamples]
+  Example: SIZEOF expression • OROP expression
+  Shift derivation
+    expression
+    ↳ 42: SIZEOF expression
+                 ↳ 34: expression • OROP expression
+  Reduce derivation
+    expression
+    ↳ 34: expression                OROP expression
+          ↳ 42: SIZEOF expression •
+ssc.y: warning: shift/reduce conflict on token ANDOP [-Wcounterexamples]
+  Example: SIZEOF expression • ANDOP expression
+  Shift derivation
+    expression
+    ↳ 42: SIZEOF expression
+                 ↳ 35: expression • ANDOP expression
+  Reduce derivation
+    expression
+    ↳ 35: expression                ANDOP expression
+          ↳ 42: SIZEOF expression •
+ssc.y: warning: shift/reduce conflict on token EQUOP [-Wcounterexamples]
+  Example: SIZEOF expression • EQUOP expression
+  Shift derivation
+    expression
+    ↳ 42: SIZEOF expression
+                 ↳ 36: expression • EQUOP expression
+  Reduce derivation
+    expression
+    ↳ 36: expression                EQUOP expression
+          ↳ 42: SIZEOF expression •
+ssc.y: warning: shift/reduce conflict on token RELOP [-Wcounterexamples]
+  Example: SIZEOF expression • RELOP expression
+  Shift derivation
+    expression
+    ↳ 42: SIZEOF expression
+                 ↳ 37: expression • RELOP expression
+  Reduce derivation
+    expression
+    ↳ 37: expression                RELOP expression
+          ↳ 42: SIZEOF expression •
+ssc.y: warning: shift/reduce conflict on token ADDOP [-Wcounterexamples]
+  Example: SIZEOF expression • ADDOP expression
+  Shift derivation
+    expression
+    ↳ 42: SIZEOF expression
+                 ↳ 38: expression • ADDOP expression
+  Reduce derivation
+    expression
+    ↳ 38: expression                ADDOP expression
+          ↳ 42: SIZEOF expression •
+ssc.y: warning: shift/reduce conflict on token MULOP [-Wcounterexamples]
+  Example: SIZEOF expression • MULOP expression
+  Shift derivation
+    expression
+    ↳ 42: SIZEOF expression
+                 ↳ 39: expression • MULOP expression
+  Reduce derivation
+    expression
+    ↳ 39: expression                MULOP expression
+          ↳ 42: SIZEOF expression •
+ssc.y: warning: shift/reduce conflict on token OROP [-Wcounterexamples]
+  Example: ADDOP expression • OROP expression
+  Shift derivation
+    expression
+    ↳ 41: ADDOP expression
+                ↳ 34: expression • OROP expression
+  Reduce derivation
+    expression
+    ↳ 34: expression               OROP expression
+          ↳ 41: ADDOP expression •
+ssc.y: warning: shift/reduce conflict on token ANDOP [-Wcounterexamples]
+  Example: ADDOP expression • ANDOP expression
+  Shift derivation
+    expression
+    ↳ 41: ADDOP expression
+                ↳ 35: expression • ANDOP expression
+  Reduce derivation
+    expression
+    ↳ 35: expression               ANDOP expression
+          ↳ 41: ADDOP expression •
+ssc.y: warning: shift/reduce conflict on token EQUOP [-Wcounterexamples]
+  Example: ADDOP expression • EQUOP expression
+  Shift derivation
+    expression
+    ↳ 41: ADDOP expression
+                ↳ 36: expression • EQUOP expression
+  Reduce derivation
+    expression
+    ↳ 36: expression               EQUOP expression
+          ↳ 41: ADDOP expression •
+ssc.y: warning: shift/reduce conflict on token RELOP [-Wcounterexamples]
+  Example: ADDOP expression • RELOP expression
+  Shift derivation
+    expression
+    ↳ 41: ADDOP expression
+                ↳ 37: expression • RELOP expression
+  Reduce derivation
+    expression
+    ↳ 37: expression               RELOP expression
+          ↳ 41: ADDOP expression •
+ssc.y: warning: shift/reduce conflict on token ADDOP [-Wcounterexamples]
+  Example: ADDOP expression • ADDOP expression
+  Shift derivation
+    expression
+    ↳ 41: ADDOP expression
+                ↳ 38: expression • ADDOP expression
+  Reduce derivation
+    expression
+    ↳ 38: expression               ADDOP expression
+          ↳ 41: ADDOP expression •
+ssc.y: warning: shift/reduce conflict on token MULOP [-Wcounterexamples]
+  Example: ADDOP expression • MULOP expression
+  Shift derivation
+    expression
+    ↳ 41: ADDOP expression
+                ↳ 39: expression • MULOP expression
+  Reduce derivation
+    expression
+    ↳ 39: expression               MULOP expression
+          ↳ 41: ADDOP expression •
+ssc.y: warning: shift/reduce conflict on token OROP [-Wcounterexamples]
+  Example: NOTOP expression • OROP expression
+  Shift derivation
+    expression
+    ↳ 40: NOTOP expression
+                ↳ 34: expression • OROP expression
+  Reduce derivation
+    expression
+    ↳ 34: expression               OROP expression
+          ↳ 40: NOTOP expression •
+ssc.y: warning: shift/reduce conflict on token ANDOP [-Wcounterexamples]
+  Example: NOTOP expression • ANDOP expression
+  Shift derivation
+    expression
+    ↳ 40: NOTOP expression
+                ↳ 35: expression • ANDOP expression
+  Reduce derivation
+    expression
+    ↳ 35: expression               ANDOP expression
+          ↳ 40: NOTOP expression •
+ssc.y: warning: shift/reduce conflict on token EQUOP [-Wcounterexamples]
+  Example: NOTOP expression • EQUOP expression
+  Shift derivation
+    expression
+    ↳ 40: NOTOP expression
+                ↳ 36: expression • EQUOP expression
+  Reduce derivation
+    expression
+    ↳ 36: expression               EQUOP expression
+          ↳ 40: NOTOP expression •
+ssc.y: warning: shift/reduce conflict on token RELOP [-Wcounterexamples]
+  Example: NOTOP expression • RELOP expression
+  Shift derivation
+    expression
+    ↳ 40: NOTOP expression
+                ↳ 37: expression • RELOP expression
+  Reduce derivation
+    expression
+    ↳ 37: expression               RELOP expression
+          ↳ 40: NOTOP expression •
+ssc.y: warning: shift/reduce conflict on token ADDOP [-Wcounterexamples]
+  Example: NOTOP expression • ADDOP expression
+  Shift derivation
+    expression
+    ↳ 40: NOTOP expression
+                ↳ 38: expression • ADDOP expression
+  Reduce derivation
+    expression
+    ↳ 38: expression               ADDOP expression
+          ↳ 40: NOTOP expression •
+ssc.y: warning: shift/reduce conflict on token MULOP [-Wcounterexamples]
+  Example: NOTOP expression • MULOP expression
+  Shift derivation
+    expression
+    ↳ 40: NOTOP expression
+                ↳ 39: expression • MULOP expression
+  Reduce derivation
+    expression
+    ↳ 39: expression               MULOP expression
+          ↳ 40: NOTOP expression •
+ssc.y: warning: shift/reduce conflict on token OROP [-Wcounterexamples]
+  Example: expression OROP expression • OROP expression
+  Shift derivation
+    expression
+    ↳ 34: expression OROP expression
+                          ↳ 34: expression • OROP expression
+  Reduce derivation
+    expression
+    ↳ 34: expression                         OROP expression
+          ↳ 34: expression OROP expression •
+ssc.y: warning: shift/reduce conflict on token ANDOP [-Wcounterexamples]
+  Example: expression OROP expression • ANDOP expression
+  Shift derivation
+    expression
+    ↳ 34: expression OROP expression
+                          ↳ 35: expression • ANDOP expression
+  Reduce derivation
+    expression
+    ↳ 35: expression                         ANDOP expression
+          ↳ 34: expression OROP expression •
+ssc.y: warning: shift/reduce conflict on token EQUOP [-Wcounterexamples]
+  Example: expression OROP expression • EQUOP expression
+  Shift derivation
+    expression
+    ↳ 34: expression OROP expression
+                          ↳ 36: expression • EQUOP expression
+  Reduce derivation
+    expression
+    ↳ 36: expression                         EQUOP expression
+          ↳ 34: expression OROP expression •
+ssc.y: warning: shift/reduce conflict on token RELOP [-Wcounterexamples]
+  Example: expression OROP expression • RELOP expression
+  Shift derivation
+    expression
+    ↳ 34: expression OROP expression
+                          ↳ 37: expression • RELOP expression
+  Reduce derivation
+    expression
+    ↳ 37: expression                         RELOP expression
+          ↳ 34: expression OROP expression •
+ssc.y: warning: shift/reduce conflict on token ADDOP [-Wcounterexamples]
+  Example: expression OROP expression • ADDOP expression
+  Shift derivation
+    expression
+    ↳ 34: expression OROP expression
+                          ↳ 38: expression • ADDOP expression
+  Reduce derivation
+    expression
+    ↳ 38: expression                         ADDOP expression
+          ↳ 34: expression OROP expression •
+ssc.y: warning: shift/reduce conflict on token MULOP [-Wcounterexamples]
+  Example: expression OROP expression • MULOP expression
+  Shift derivation
+    expression
+    ↳ 34: expression OROP expression
+                          ↳ 39: expression • MULOP expression
+  Reduce derivation
+    expression
+    ↳ 39: expression                         MULOP expression
+          ↳ 34: expression OROP expression •
+ssc.y: warning: shift/reduce conflict on token OROP [-Wcounterexamples]
+  Example: expression ANDOP expression • OROP expression
+  Shift derivation
+    expression
+    ↳ 35: expression ANDOP expression
+                           ↳ 34: expression • OROP expression
+  Reduce derivation
+    expression
+    ↳ 34: expression                          OROP expression
+          ↳ 35: expression ANDOP expression •
+ssc.y: warning: shift/reduce conflict on token ANDOP [-Wcounterexamples]
+  Example: expression ANDOP expression • ANDOP expression
+  Shift derivation
+    expression
+    ↳ 35: expression ANDOP expression
+                           ↳ 35: expression • ANDOP expression
+  Reduce derivation
+    expression
+    ↳ 35: expression                          ANDOP expression
+          ↳ 35: expression ANDOP expression •
+ssc.y: warning: shift/reduce conflict on token EQUOP [-Wcounterexamples]
+  Example: expression ANDOP expression • EQUOP expression
+  Shift derivation
+    expression
+    ↳ 35: expression ANDOP expression
+                           ↳ 36: expression • EQUOP expression
+  Reduce derivation
+    expression
+    ↳ 36: expression                          EQUOP expression
+          ↳ 35: expression ANDOP expression •
+ssc.y: warning: shift/reduce conflict on token RELOP [-Wcounterexamples]
+  Example: expression ANDOP expression • RELOP expression
+  Shift derivation
+    expression
+    ↳ 35: expression ANDOP expression
+                           ↳ 37: expression • RELOP expression
+  Reduce derivation
+    expression
+    ↳ 37: expression                          RELOP expression
+          ↳ 35: expression ANDOP expression •
+ssc.y: warning: shift/reduce conflict on token ADDOP [-Wcounterexamples]
+  Example: expression ANDOP expression • ADDOP expression
+  Shift derivation
+    expression
+    ↳ 35: expression ANDOP expression
+                           ↳ 38: expression • ADDOP expression
+  Reduce derivation
+    expression
+    ↳ 38: expression                          ADDOP expression
+          ↳ 35: expression ANDOP expression •
+ssc.y: warning: shift/reduce conflict on token MULOP [-Wcounterexamples]
+  Example: expression ANDOP expression • MULOP expression
+  Shift derivation
+    expression
+    ↳ 35: expression ANDOP expression
+                           ↳ 39: expression • MULOP expression
+  Reduce derivation
+    expression
+    ↳ 39: expression                          MULOP expression
+          ↳ 35: expression ANDOP expression •
+ssc.y: warning: shift/reduce conflict on token OROP [-Wcounterexamples]
+  Example: expression EQUOP expression • OROP expression
+  Shift derivation
+    expression
+    ↳ 36: expression EQUOP expression
+                           ↳ 34: expression • OROP expression
+  Reduce derivation
+    expression
+    ↳ 34: expression                          OROP expression
+          ↳ 36: expression EQUOP expression •
+ssc.y: warning: shift/reduce conflict on token ANDOP [-Wcounterexamples]
+  Example: expression EQUOP expression • ANDOP expression
+  Shift derivation
+    expression
+    ↳ 36: expression EQUOP expression
+                           ↳ 35: expression • ANDOP expression
+  Reduce derivation
+    expression
+    ↳ 35: expression                          ANDOP expression
+          ↳ 36: expression EQUOP expression •
+ssc.y: warning: shift/reduce conflict on token EQUOP [-Wcounterexamples]
+  Example: expression EQUOP expression • EQUOP expression
+  Shift derivation
+    expression
+    ↳ 36: expression EQUOP expression
+                           ↳ 36: expression • EQUOP expression
+  Reduce derivation
+    expression
+    ↳ 36: expression                          EQUOP expression
+          ↳ 36: expression EQUOP expression •
+ssc.y: warning: shift/reduce conflict on token RELOP [-Wcounterexamples]
+  Example: expression EQUOP expression • RELOP expression
+  Shift derivation
+    expression
+    ↳ 36: expression EQUOP expression
+                           ↳ 37: expression • RELOP expression
+  Reduce derivation
+    expression
+    ↳ 37: expression                          RELOP expression
+          ↳ 36: expression EQUOP expression •
+ssc.y: warning: shift/reduce conflict on token ADDOP [-Wcounterexamples]
+  Example: expression EQUOP expression • ADDOP expression
+  Shift derivation
+    expression
+    ↳ 36: expression EQUOP expression
+                           ↳ 38: expression • ADDOP expression
+  Reduce derivation
+    expression
+    ↳ 38: expression                          ADDOP expression
+          ↳ 36: expression EQUOP expression •
+ssc.y: warning: shift/reduce conflict on token MULOP [-Wcounterexamples]
+  Example: expression EQUOP expression • MULOP expression
+  Shift derivation
+    expression
+    ↳ 36: expression EQUOP expression
+                           ↳ 39: expression • MULOP expression
+  Reduce derivation
+    expression
+    ↳ 39: expression                          MULOP expression
+          ↳ 36: expression EQUOP expression •
+ssc.y: warning: shift/reduce conflict on token OROP [-Wcounterexamples]
+  Example: expression RELOP expression • OROP expression
+  Shift derivation
+    expression
+    ↳ 37: expression RELOP expression
+                           ↳ 34: expression • OROP expression
+  Reduce derivation
+    expression
+    ↳ 34: expression                          OROP expression
+          ↳ 37: expression RELOP expression •
+ssc.y: warning: shift/reduce conflict on token ANDOP [-Wcounterexamples]
+  Example: expression RELOP expression • ANDOP expression
+  Shift derivation
+    expression
+    ↳ 37: expression RELOP expression
+                           ↳ 35: expression • ANDOP expression
+  Reduce derivation
+    expression
+    ↳ 35: expression                          ANDOP expression
+          ↳ 37: expression RELOP expression •
+ssc.y: warning: shift/reduce conflict on token EQUOP [-Wcounterexamples]
+  Example: expression RELOP expression • EQUOP expression
+  Shift derivation
+    expression
+    ↳ 37: expression RELOP expression
+                           ↳ 36: expression • EQUOP expression
+  Reduce derivation
+    expression
+    ↳ 36: expression                          EQUOP expression
+          ↳ 37: expression RELOP expression •
+ssc.y: warning: shift/reduce conflict on token RELOP [-Wcounterexamples]
+  Example: expression RELOP expression • RELOP expression
+  Shift derivation
+    expression
+    ↳ 37: expression RELOP expression
+                           ↳ 37: expression • RELOP expression
+  Reduce derivation
+    expression
+    ↳ 37: expression                          RELOP expression
+          ↳ 37: expression RELOP expression •
+ssc.y: warning: shift/reduce conflict on token ADDOP [-Wcounterexamples]
+  Example: expression RELOP expression • ADDOP expression
+  Shift derivation
+    expression
+    ↳ 37: expression RELOP expression
+                           ↳ 38: expression • ADDOP expression
+  Reduce derivation
+    expression
+    ↳ 38: expression                          ADDOP expression
+          ↳ 37: expression RELOP expression •
+ssc.y: warning: shift/reduce conflict on token MULOP [-Wcounterexamples]
+  Example: expression RELOP expression • MULOP expression
+  Shift derivation
+    expression
+    ↳ 37: expression RELOP expression
+                           ↳ 39: expression • MULOP expression
+  Reduce derivation
+    expression
+    ↳ 39: expression                          MULOP expression
+          ↳ 37: expression RELOP expression •
+ssc.y: warning: shift/reduce conflict on token OROP [-Wcounterexamples]
+  Example: expression ADDOP expression • OROP expression
+  Shift derivation
+    expression
+    ↳ 38: expression ADDOP expression
+                           ↳ 34: expression • OROP expression
+  Reduce derivation
+    expression
+    ↳ 34: expression                          OROP expression
+          ↳ 38: expression ADDOP expression •
+ssc.y: warning: shift/reduce conflict on token ANDOP [-Wcounterexamples]
+  Example: expression ADDOP expression • ANDOP expression
+  Shift derivation
+    expression
+    ↳ 38: expression ADDOP expression
+                           ↳ 35: expression • ANDOP expression
+  Reduce derivation
+    expression
+    ↳ 35: expression                          ANDOP expression
+          ↳ 38: expression ADDOP expression •
+ssc.y: warning: shift/reduce conflict on token EQUOP [-Wcounterexamples]
+  Example: expression ADDOP expression • EQUOP expression
+  Shift derivation
+    expression
+    ↳ 38: expression ADDOP expression
+                           ↳ 36: expression • EQUOP expression
+  Reduce derivation
+    expression
+    ↳ 36: expression                          EQUOP expression
+          ↳ 38: expression ADDOP expression •
+ssc.y: warning: shift/reduce conflict on token RELOP [-Wcounterexamples]
+  Example: expression ADDOP expression • RELOP expression
+  Shift derivation
+    expression
+    ↳ 38: expression ADDOP expression
+                           ↳ 37: expression • RELOP expression
+  Reduce derivation
+    expression
+    ↳ 37: expression                          RELOP expression
+          ↳ 38: expression ADDOP expression •
+ssc.y: warning: shift/reduce conflict on token ADDOP [-Wcounterexamples]
+  Example: expression ADDOP expression • ADDOP expression
+  Shift derivation
+    expression
+    ↳ 38: expression ADDOP expression
+                           ↳ 38: expression • ADDOP expression
+  Reduce derivation
+    expression
+    ↳ 38: expression                          ADDOP expression
+          ↳ 38: expression ADDOP expression •
+ssc.y: warning: shift/reduce conflict on token MULOP [-Wcounterexamples]
+  Example: expression ADDOP expression • MULOP expression
+  Shift derivation
+    expression
+    ↳ 38: expression ADDOP expression
+                           ↳ 39: expression • MULOP expression
+  Reduce derivation
+    expression
+    ↳ 39: expression                          MULOP expression
+          ↳ 38: expression ADDOP expression •
+ssc.y: warning: shift/reduce conflict on token OROP [-Wcounterexamples]
+  Example: expression MULOP expression • OROP expression
+  Shift derivation
+    expression
+    ↳ 39: expression MULOP expression
+                           ↳ 34: expression • OROP expression
+  Reduce derivation
+    expression
+    ↳ 34: expression                          OROP expression
+          ↳ 39: expression MULOP expression •
+ssc.y: warning: shift/reduce conflict on token ANDOP [-Wcounterexamples]
+  Example: expression MULOP expression • ANDOP expression
+  Shift derivation
+    expression
+    ↳ 39: expression MULOP expression
+                           ↳ 35: expression • ANDOP expression
+  Reduce derivation
+    expression
+    ↳ 35: expression                          ANDOP expression
+          ↳ 39: expression MULOP expression •
+ssc.y: warning: shift/reduce conflict on token EQUOP [-Wcounterexamples]
+  Example: expression MULOP expression • EQUOP expression
+  Shift derivation
+    expression
+    ↳ 39: expression MULOP expression
+                           ↳ 36: expression • EQUOP expression
+  Reduce derivation
+    expression
+    ↳ 36: expression                          EQUOP expression
+          ↳ 39: expression MULOP expression •
+ssc.y: warning: shift/reduce conflict on token RELOP [-Wcounterexamples]
+  Example: expression MULOP expression • RELOP expression
+  Shift derivation
+    expression
+    ↳ 39: expression MULOP expression
+                           ↳ 37: expression • RELOP expression
+  Reduce derivation
+    expression
+    ↳ 37: expression                          RELOP expression
+          ↳ 39: expression MULOP expression •
+ssc.y: warning: shift/reduce conflict on token ADDOP [-Wcounterexamples]
+  Example: expression MULOP expression • ADDOP expression
+  Shift derivation
+    expression
+    ↳ 39: expression MULOP expression
+                           ↳ 38: expression • ADDOP expression
+  Reduce derivation
+    expression
+    ↳ 38: expression                          ADDOP expression
+          ↳ 39: expression MULOP expression •
+ssc.y: warning: shift/reduce conflict on token MULOP [-Wcounterexamples]
+  Example: expression MULOP expression • MULOP expression
+  Shift derivation
+    expression
+    ↳ 39: expression MULOP expression
+                           ↳ 39: expression • MULOP expression
+  Reduce derivation
+    expression
+    ↳ 39: expression                          MULOP expression
+          ↳ 39: expression MULOP expression •
+ssc.y: warning: shift/reduce conflict on token COMMA [-Wcounterexamples]
+  Example: general_expression COMMA general_expression • COMMA general_expression
+  Shift derivation
+    general_expression
+    ↳ 58: general_expression COMMA general_expression
+                                   ↳ 58: general_expression • COMMA general_expression
+  Reduce derivation
+    general_expression
+    ↳ 58: general_expression                                  COMMA general_expression
+          ↳ 58: general_expression COMMA general_expression •
+ssc.y: warning: shift/reduce conflict on token ELSE [-Wcounterexamples]
+  Example: IF LPAREN general_expression RPAREN IF LPAREN general_expression RPAREN statement • ELSE statement
+  Shift derivation
+    if_statement
+    ↳ 143: IF LPAREN general_expression RPAREN statement                                                                           if_tail
+                                               ↳ 132: if_statement                                                                 ↳ 143: ε
+                                                      ↳ 143: IF LPAREN general_expression RPAREN statement if_tail
+                                                                                                           ↳ 144: • ELSE statement
+  Reduce derivation
+    if_statement
+    ↳ 143: IF LPAREN general_expression RPAREN statement                                                              if_tail
+                                               ↳ 132: if_statement                                                    ↳ 144: ELSE statement
+                                                      ↳ 143: IF LPAREN general_expression RPAREN statement if_tail
+                                                                                                           ↳ 145: ε •
